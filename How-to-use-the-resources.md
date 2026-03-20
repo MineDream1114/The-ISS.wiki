@@ -1,0 +1,1 @@
+All videos are taken by YouTube and has permission to be shared and whatsoever. **But**, you have no permission to use it in social media and SNS. Only for sharing with contacts and watching it.
